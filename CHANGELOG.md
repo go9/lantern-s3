@@ -5,6 +5,9 @@ All notable changes are documented here ([Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+### Changed
+- Needs lantern_ui 0.13: the empty folder uses the `:actions` slot of its `empty_state`. With 0.12 its Upload button does not show.
+
 ### Added
 - **Uploader opens in a slide-over sheet over the table** (scoped to the
   Explorer itself, not the viewport) — the Explorer's

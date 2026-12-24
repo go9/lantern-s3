@@ -1017,11 +1017,11 @@ defmodule LanternS3.Explorer do
       <%= if Scope.can?(@scope, :upload) do %>
         <EmptyState.empty_state icon="folder-open" title="This folder is empty">
           Upload files to this folder
-          <:action>
+          <:actions>
             <Button.button size="sm" phx-click="toggle_uploader" phx-target={@myself}>
               <span class="hero-arrow-up-tray lt-icon" /> Upload
             </Button.button>
-          </:action>
+          </:actions>
         </EmptyState.empty_state>
       <% else %>
         <EmptyState.empty_state icon="folder-open" title="This folder is empty" />
