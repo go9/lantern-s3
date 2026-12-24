@@ -32,7 +32,7 @@ defmodule LanternS3.MixProject do
       {:phoenix, "~> 1.7"},
       {:phoenix_live_view, "~> 1.0"},
       {:phoenix_html, "~> 4.0"},
-      {:lantern_ui, github: "go9/lantern-ui"},
+      {:lantern_ui, github: "go9/lantern-ui", ref: "eb661b8417c4e73e86eae81221f0f680ac373f82"},
       {:ex_aws, "~> 2.1"},
       {:ex_aws_s3, "~> 2.0"},
       {:aws_signature, "~> 0.4"},
